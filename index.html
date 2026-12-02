@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devanahalli Care Multi-Specialty Hospital | 24/7 Emergency &amp; Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== PUBLIC WEBSITE ==================== -->
+  <div id="public-site">
+    <!-- Top Emergency & Announcement Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-bar-left">
+          <span class="pulse-dot"></span>
+          <span id="site-announcement">24/7 Emergency, Trauma &amp; Ambulance Services Available Near Devanahalli</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="tel:+918027681234" id="top-emergency-link" class="top-link">
+            <strong>Emergency:</strong> <span id="site-emergency-phone">+91 80 2768 1234</span>
+          </a>
+          <a href="https://maps.app.goo.gl/mtjZW6xcvMjNhWu18" target="_blank" rel="noopener noreferrer" id="top-map-link" class="top-link">
+            📍 Devanahalli, Bengaluru
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">
+          <div class="brand-icon">✚</div>
+          <div>
+            <span class="brand-name" id="nav-hospital-name">Devanahalli Care Hospital</span>
+            <span class="brand-sub" id="nav-hospital-tagline">Multi-Specialty &amp; 24/7 Trauma Centre</span>
+          </div>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#departments">Departments</a>
+          <a href="#doctors">Doctors</a>
+          <a href="#facilities">Facilities</a>
+          <a href="#location">Location</a>
+          <a href="#appointment" class="btn btn-primary btn-sm">Book Appointment</a>
+          <button type="button" id="open-admin-btn" class="btn btn-outline btn-sm">Admin Portal</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">🏥 Trusted Healthcare Near Devanahalli &amp; Kempegowda Airport</div>
+          <h1 id="hero-title">Compassionate, Advanced Medical Care Close to Home</h1>
+          <p id="hero-subtitle">
+            Equipped with 24/7 Emergency &amp; ICU, modular operation theatres, digital diagnostics, and experienced specialists serving Devanahalli and North Bengaluru.
+          </p>
+          <div class="hero-actions">
+            <a href="#appointment" class="btn btn-primary btn-lg">Book an Appointment</a>
+            <a href="https://maps.app.goo.gl/mtjZW6xcvMjNhWu18" target="_blank" rel="noopener noreferrer" id="hero-map-btn" class="btn btn-secondary btn-lg">
+              📍 Get Map Directions
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong id="stat-beds">120+</strong>
+              <span>Hospital Beds</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-doctors-count">6+</strong>
+              <span>Specialists</span>
+            </div>
+            <div class="stat-item">
+              <strong>24/7</strong>
+              <span>Emergency &amp; ICU</span>
+            </div>
+            <div class="stat-item">
+              <strong>10 Min</strong>
+              <span>From Airport</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="images/hero-hospital.jpg" alt="Devanahalli Care Multi-Specialty Hospital Exterior" />
+            <div class="floating-card">
+              <div class="floating-icon">🚑</div>
+              <div>
+                <strong>24/7 Ambulance Dispatch</strong>
+                <span>Rapid response across Devanahalli &amp; NH-44</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Info Strip -->
+    <section class="quick-strip">
+      <div class="container quick-strip-grid">
+        <div class="quick-card">
+          <span class="quick-icon">🩺</span>
+          <div>
+            <h3>OPD Timings</h3>
+            <p id="site-opd-hours">Mon – Sat: 8:30 AM – 8:30 PM<br/>Sun: 9:30 AM – 2:00 PM</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon">🔬</span>
+          <div>
+            <h3>24/7 Diagnostics &amp; Pharmacy</h3>
+            <p>CT Scan, X-Ray, Ultrasound, Pathology Lab &amp; In-house Pharmacy open round the clock.</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon">📍</span>
+          <div>
+            <h3>Easy Access Location</h3>
+            <p>Near Devanahalli Town, NH-44.<br/><a href="https://maps.app.goo.gl/mtjZW6xcvMjNhWu18" target="_blank" rel="noopener noreferrer" class="inline-link">Open Google Maps →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Centres of Excellence</span>
+          <h2>Specialized Medical Departments</h2>
+          <p>Comprehensive inpatient and outpatient care delivered by multidisciplinary clinical teams.</p>
+        </div>
+        <div id="departments-grid" class="departments-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Expert Medical Team</span>
+          <h2>Meet Our Specialists</h2>
+          <p>Experienced physicians and surgeons committed to ethical, patient-first treatment.</p>
+        </div>
+
+        <div class="team-banner">
+          <img src="images/doctors-team.jpg" alt="Our Medical Team at Devanahalli Care Hospital" />
+          <div class="team-banner-overlay">
+            <h3>Dedicated Consultants Across Major Specialties</h3>
+            <p>Personalized consultations, second opinions, and coordinated surgical care.</p>
+          </div>
+        </div>
+
+        <div id="doctors-grid" class="doctors-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities & Gallery Section -->
+    <section id="facilities" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Infrastructure &amp; Gallery</span>
+          <h2>Modern Care Facilities</h2>
+          <p>Designed for patient comfort, infection control, and rapid clinical response.</p>
+        </div>
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section id="appointment" class="section section-alt">
+      <div class="container appointment-wrapper">
+        <div class="appointment-info">
+          <span class="section-tag">Easy Scheduling</span>
+          <h2>Book Your Hospital Visit</h2>
+          <p>Skip the waiting room. Schedule your OPD consultation or health checkup online and receive instant confirmation.</p>
+          <ul class="check-list">
+            <li>✔ Instant booking confirmation token</li>
+            <li>✔ Cashless insurance &amp; TPA desk support</li>
+            <li>✔ Priority senior citizen &amp; maternity assistance</li>
+            <li>✔ Dedicated emergency triage on arrival</li>
+          </ul>
+          <div class="emergency-box">
+            <strong>Need Immediate Emergency Help?</strong>
+            <p>Call our 24/7 casualty desk at <span id="booking-emergency-phone">+91 80 2768 1234</span></p>
+          </div>
+        </div>
+
+        <form id="appointment-form" class="card form-card">
+          <h3>Patient Appointment Form</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-name">Patient Full Name *</label>
+              <input type="text" id="appt-name" placeholder="e.g., Ramesh Gowda" required />
+            </div>
+            <div class="form-group">
+              <label for="appt-phone">Mobile Number *</label>
+              <input type="tel" id="appt-phone" placeholder="e.g., 9876543210" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-dept">Department *</label>
+              <select id="appt-dept" required></select>
+            </div>
+            <div class="form-group">
+              <label for="appt-doctor">Preferred Doctor</label>
+              <select id="appt-doctor"></select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appt-date">Preferred Date *</label>
+              <input type="date" id="appt-date" required />
+            </div>
+            <div class="form-group">
+              <label for="appt-slot">Time Slot *</label>
+              <select id="appt-slot" required>
+                <option value="09:00 AM - 11:00 AM">Morning (09:00 AM - 11:00 AM)</option>
+                <option value="11:30 AM - 01:30 PM">Midday (11:30 AM - 01:30 PM)</option>
+                <option value="04:00 PM - 06:00 PM">Evening (04:00 PM - 06:00 PM)</option>
+                <option value="06:30 PM - 08:30 PM">Late Evening (06:30 PM - 08:30 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="appt-notes">Symptoms / Reason for Visit</label>
+            <textarea id="appt-notes" rows="3" placeholder="Briefly describe symptoms or checkup request..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+          <div id="appt-feedback" class="feedback-banner hidden"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Location & Google Map Section -->
+    <section id="location" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Find Us</span>
+          <h2>Hospital Location &amp; Directions</h2>
+          <p>Conveniently located near Devanahalli with ample parking and ambulance access.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="card location-details">
+            <h3 id="loc-hospital-name">Devanahalli Care Hospital</h3>
+            <p class="loc-address" id="site-address">
+              NH-44, Near Devanahalli Town &amp; Kempegowda International Airport Road,<br />
+              Devanahalli, Bengaluru Rural, Karnataka 562110
+            </p>
+            <div class="loc-meta">
+              <div><strong>Emergency Helpline:</strong> <span id="loc-emergency-phone">+91 80 2768 1234</span></div>
+              <div><strong>General Reception:</strong> <span id="loc-general-phone">+91 80 2768 5678</span></div>
+              <div><strong>Email:</strong> <span id="loc-email">care@devanahallihospital.in</span></div>
+              <div><strong>Coordinates:</strong> 13.2459° N, 77.6865° E (Devanahalli)</div>
+            </div>
+            <div class="loc-actions">
+              <a id="site-map-link" href="https://maps.app.goo.gl/mtjZW6xcvMjNhWu18" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                📍 Open Exact Location in Google Maps
+              </a>
+              <button type="button" id="copy-map-btn" class="btn btn-outline">Copy Map Link</button>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              id="google-map-embed"
+              title="Devanahalli Hospital Location Map"
+              src="https://maps.google.com/maps?q=devanahalli+near+hospital&ll=13.2459401,77.6865138&z=14&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <strong id="footer-hospital-name">Devanahalli Care Multi-Specialty Hospital</strong>
+          <p>Serving Devanahalli &amp; North Bengaluru with 24/7 compassionate care.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#departments">Departments</a>
+          <a href="#doctors">Doctors</a>
+          <a href="#location">Map Location</a>
+          <button type="button" id="footer-admin-btn" class="link-btn">Admin Login</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== ADMIN PORTAL (SAME CODEBASE) ==================== -->
+  <div id="admin-portal" class="hidden">
+    <!-- Admin Login Screen -->
+    <div id="admin-login-screen" class="admin-login-wrap">
+      <div class="card admin-login-card">
+        <div class="admin-login-header">
+          <div class="brand-icon">✚</div>
+          <h2>Hospital Admin Portal</h2>
+          <p>Manage appointments, doctors, departments, gallery images, and map settings.</p>
+        </div>
+        <form id="admin-login-form">
+          <div class="form-group">
+            <label for="admin-username">Username</label>
+            <input type="text" id="admin-username" placeholder="admin" required />
+          </div>
+          <div class="form-group">
+            <label for="admin-password">Password</label>
+            <input type="password" id="admin-password" placeholder="••••••" required />
+          </div>
+          <div id="login-error" class="error-text hidden">Invalid username or password.</div>
+          <button type="submit" class="btn btn-primary btn-block">Sign In to Admin</button>
+        </form>
+        <div class="demo-creds">
+          <span>Demo Credentials: <code>admin</code> / <code>admin123</code></span>
+          <button type="button" id="demo-fill-btn" class="link-btn">Auto-fill &amp; Login</button>
+        </div>
+        <button type="button" id="back-to-site-login" class="btn btn-outline btn-block" style="margin-top: 12px;">
+          ← Back to Public Website
+        </button>
+      </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="admin-layout hidden">
+      <aside class="admin-sidebar">
+        <div class="admin-brand">
+          <div class="brand-icon">✚</div>
+          <div>
+            <strong>Admin Panel</strong>
+            <span>Hospital CMS</span>
+          </div>
+        </div>
+        <nav class="admin-nav">
+          <button type="button" class="admin-tab-btn active" data-tab="overview">📊 Overview</button>
+          <button type="button" class="admin-tab-btn" data-tab="appointments">📅 Appointments</button>
+          <button type="button" class="admin-tab-btn" data-tab="doctors">👨‍⚕️ Doctors</button>
+          <button type="button" class="admin-tab-btn" data-tab="departments">🏥 Departments</button>
+          <button type="button" class="admin-tab-btn" data-tab="gallery">🖼️ Gallery &amp; Images</button>
+          <button type="button" class="admin-tab-btn" data-tab="settings">⚙️ Settings &amp; Map</button>
+        </nav>
+        <div class="admin-sidebar-footer">
+          <button type="button" id="view-live-site-btn" class="btn btn-secondary btn-block">🌐 View Live Website</button>
+          <button type="button" id="admin-logout-btn" class="btn btn-outline btn-block">Log Out</button>
+        </div>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-topbar">
+          <h2 id="admin-page-title">Dashboard Overview</h2>
+          <div class="admin-topbar-actions">
+            <span class="badge badge-success">Live Sync Active</span>
+            <button type="button" id="mobile-back-site" class="btn btn-sm btn-outline">View Site</button>
+          </div>
+        </header>
+
+        <!-- Tab: Overview -->
+        <section id="tab-overview" class="admin-tab-panel">
+          <div class="kpi-grid">
+            <div class="card kpi-card">
+              <span>Total Appointments</span>
+              <strong id="kpi-total-appts">0</strong>
+            </div>
+            <div class="card kpi-card">
+              <span>Pending Requests</span>
+              <strong id="kpi-pending-appts">0</strong>
+            </div>
+            <div class="card kpi-card">
+              <span>Active Doctors</span>
+              <strong id="kpi-doctors">0</strong>
+            </div>
+            <div class="card kpi-card">
+              <span>Departments</span>
+              <strong id="kpi-depts">0</strong>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 24px;">
+            <h3>Recent Appointment Requests</h3>
+            <div class="table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Token</th>
+                    <th>Patient</th>
+                    <th>Department</th>
+                    <th>Date &amp; Slot</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="overview-appts-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Appointments -->
+        <section id="tab-appointments" class="admin-tab-panel hidden">
+          <div class="card">
+            <div class="panel-header">
+              <h3>Manage Patient Appointments</h3>
+              <select id="filter-appt-status" class="select-sm">
+                <option value="All">All Statuses</option>
+                <option value="Pending">Pending</option>
+                <option value="Confirmed">Confirmed</option>
+                <option value="Completed">Completed</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Token</th>
+                    <th>Patient &amp; Phone</th>
+                    <th>Department &amp; Doctor</th>
+                    <th>Date &amp; Slot</th>
+                    <th>Notes</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-appts-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Doctors -->
+        <section id="tab-doctors" class="admin-tab-panel hidden">
+          <div class="admin-split">
+            <form id="add-doctor-form" class="card">
+              <h3>Add New Doctor</h3>
+              <div class="form-group">
+                <label for="doc-name">Doctor Name *</label>
+                <input type="text" id="doc-name" placeholder="Dr. Ananya Rao" required />
+              </div>
+              <div class="form-group">
+                <label for="doc-specialty">Specialty *</label>
+                <input type="text" id="doc-specialty" placeholder="Cardiology" required />
+              </div>
+              <div class="form-group">
+                <label for="doc-qual">Qualification &amp; Experience *</label>
+                <input type="text" id="doc-qual" placeholder="MD, DM (Cardiology) • 12 Yrs Exp" required />
+              </div>
+              <div class="form-group">
+                <label for="doc-timing">OPD Timing *</label>
+                <input type="text" id="doc-timing" placeholder="Mon-Sat, 10 AM - 4 PM" required />
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Add Doctor</button>
+            </form>
+
+            <div class="card">
+              <h3>Current Doctors</h3>
+              <div id="admin-doctors-list" class="admin-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Departments -->
+        <section id="tab-departments" class="admin-tab-panel hidden">
+          <div class="admin-split">
+            <form id="add-dept-form" class="card">
+              <h3>Add Department</h3>
+              <div class="form-group">
+                <label for="dept-icon">Icon (Emoji)</label>
+                <input type="text" id="dept-icon" placeholder="🫀" value="🩺" required />
+              </div>
+              <div class="form-group">
+                <label for="dept-name">Department Name *</label>
+                <input type="text" id="dept-name" placeholder="Neurology" required />
+              </div>
+              <div class="form-group">
+                <label for="dept-desc">Description *</label>
+                <textarea id="dept-desc" rows="3" placeholder="Comprehensive stroke and neurological care..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Add Department</button>
+            </form>
+
+            <div class="card">
+              <h3>Active Departments</h3>
+              <div id="admin-depts-list" class="admin-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Gallery -->
+        <section id="tab-gallery" class="admin-tab-panel hidden">
+          <div class="admin-split">
+            <form id="add-gallery-form" class="card">
+              <h3>Add Facility Image</h3>
+              <div class="form-group">
+                <label for="gal-title">Title / Caption *</label>
+                <input type="text" id="gal-title" placeholder="Modern ICU &amp; Recovery Suite" required />
+              </div>
+              <div class="form-group">
+                <label for="gal-url">Image URL or Relative Path</label>
+                <input type="text" id="gal-url" placeholder="images/care-facility.jpg or https://..." />
+              </div>
+              <div class="form-group">
+                <label for="gal-file">Or Upload Local Image</label>
+                <input type="file" id="gal-file" accept="image/*" />
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Add to Gallery</button>
+            </form>
+
+            <div class="card">
+              <h3>Gallery Items</h3>
+              <div id="admin-gallery-list" class="admin-gallery-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Settings & Map -->
+        <section id="tab-settings" class="admin-tab-panel hidden">
+          <form id="settings-form" class="card">
+            <h3>Hospital Profile, Contact &amp; Map Location</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="set-name">Hospital Name</label>
+                <input type="text" id="set-name" required />
+              </div>
+              <div class="form-group">
+                <label for="set-tagline">Tagline</label>
+                <input type="text" id="set-tagline" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="set-announcement">Top Bar Announcement</label>
+              <input type="text" id="set-announcement" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="set-emergency">Emergency Phone</label>
+                <input type="text" id="set-emergency" required />
+              </div>
+              <div class="form-group">
+                <label for="set-phone">Reception Phone</label>
+                <input type="text" id="set-phone" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="set-email">Contact Email</label>
+                <input type="email" id="set-email" required />
+              </div>
+              <div class="form-group">
+                <label for="set-beds">Bed Capacity Label</label>
+                <input type="text" id="set-beds" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="set-address">Hospital Address</label>
+              <textarea id="set-address" rows="2" required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="set-map-link">Google Maps Share Link</label>
+              <input type="url" id="set-map-link" required />
+            </div>
+            <div class="settings-actions">
+              <button type="submit" class="btn btn-primary">Save Settings</button>
+              <button type="button" id="reset-data-btn" class="btn btn-danger">Reset All Data to Defaults</button>
+            </div>
+            <div id="settings-feedback" class="feedback-banner hidden"></div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
